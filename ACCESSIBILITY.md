@@ -17,6 +17,7 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 | --- | --- | --- | --- |
 | Odkazy po vyřešení konfliktu měly barvu `#2a7de1`, kontrast jen 3,6 : 1 na světlém pozadí | výpočet kontrastu (stejná chyba jako Contrast Error ve WAVE) | `9f281ed` | 1.4.3 |
 | Na širokém okně lepivá hlavička zakrývala nadpis sekce po kliknutí v navigaci a prvek s fokusem při Shift+Tab | test klávesnicí na šířce 1200 px | `303ab6e` | 2.4.11 |
+| Při přiblížení na 200 % (okno 960 × 540 px) lepivá hlavička trvale zabírala asi 30 % výšky a obsah se četl jen v úzkém pruhu | test přiblížení na 200 % | `87aa37b` | 1.4.10 |
 
 ## Test media rules
 
