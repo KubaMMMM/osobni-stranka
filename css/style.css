@@ -407,8 +407,23 @@ footer {
   }
 }
 
+/* Omezená průhlednost: karty a navigace dostanou plnou barvu, bez rozostření */
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  :root {
+    --card-bg: #ffffff;
+  }
+
+  .card {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+/* V tmavém režimu plná tmavá barva (vyšší kontrast si nechává svoji černou) */
+@media (prefers-reduced-transparency: reduce) and (prefers-color-scheme: dark) and (prefers-contrast: no-preference) {
+  :root {
+    --card-bg: #1e2229;
+  }
 }
 
 @media (forced-colors: active) {
