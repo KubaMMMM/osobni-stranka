@@ -138,6 +138,16 @@ a:hover {
   font-weight: 600;
   text-decoration: none;
   background-color: var(--card-bg);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Při najetí myší nebo fokusu se odkaz zvedne a podbarví.
+   Stav je poznat i bez pohybu podle změny pozadí a podtržení. */
+.site-header nav a:hover,
+.site-header nav a:focus-visible {
+  transform: translateY(-0.125rem);
+  background-color: var(--bg);
+  text-decoration: underline;
 }
 
 /* Obsah */
@@ -376,8 +386,25 @@ footer {
   }
 }
 
+/* Omezený pohyb: vypnu animaci karet, plynulé rolování a posun odkazů.
+   Barevná změna při najetí zůstává, ta se nehýbe. */
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card {
+    animation: none;
+  }
+
+  .site-header nav a {
+    transition: none;
+  }
+
+  .site-header nav a:hover,
+  .site-header nav a:focus-visible {
+    transform: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
