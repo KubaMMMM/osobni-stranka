@@ -10,12 +10,10 @@
   --muted: #4b5159;
   --link: #1a5fb4;
   --link-hover: #083f78;
-  --accent: #b34700;
   --card-bg: rgba(255, 255, 255, 0.72);
   --card-border: #c9c4b8;
   --header-bg: linear-gradient(135deg, #e4ecf7, #f6eadf);
   --focus: #b34700;
-  --table-stripe: rgba(0, 0, 0, 0.04);
   --radius: 0.25rem;
   --space: 1rem;
 
@@ -112,7 +110,6 @@ a:hover {
 
 .site-header > p {
   color: var(--muted);
-  font-size: 1.1rem;
 }
 
 .site-header nav ul {
@@ -129,9 +126,8 @@ a:hover {
   align-items: center;
   min-height: 2.75rem;
   padding: 0.5rem 1rem;
-  border: 0.125rem solid var(--link);
+  border: 0.0625rem solid var(--link);
   border-radius: var(--radius);
-  font-weight: 600;
   text-decoration: none;
   background-color: var(--card-bg);
   transition: transform 0.2s ease, background-color 0.2s ease;
@@ -162,7 +158,6 @@ main {
   backdrop-filter: blur(0.5rem);
   border: 0.0625rem solid var(--card-border);
   border-radius: var(--radius);
-  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.08);
   animation: objeveni 0.6s ease-out both;
 }
 
@@ -207,7 +202,6 @@ table {
 
 caption {
   text-align: left;
-  font-weight: 600;
   padding-bottom: 0.5rem;
 }
 
@@ -226,10 +220,6 @@ td {
   td {
     padding: 0.6rem 0.75rem;
   }
-}
-
-tbody tr:nth-child(even) {
-  background-color: var(--table-stripe);
 }
 
 /* Footer */
@@ -263,10 +253,6 @@ footer {
 
 /* Notebook: hlavička se jménem vlevo a navigací vpravo, zůstává nahoře */
 @media (min-width: 60em) {
-  h1 {
-    font-size: 2.5rem;
-  }
-
   .site-header {
     display: grid;
     grid-template-columns: 1fr auto;
@@ -330,12 +316,10 @@ footer {
     --muted: #b6bcc5;
     --link: #8cc2ff;
     --link-hover: #c2deff;
-    --accent: #ffb066;
     --card-bg: rgba(30, 34, 41, 0.75);
     --card-border: #434a56;
     --header-bg: linear-gradient(135deg, #1b2533, #2a2119);
     --focus: #ffb066;
-    --table-stripe: rgba(255, 255, 255, 0.05);
 
     /* tmavé posuvníky a formulářové prvky */
     color-scheme: dark;
@@ -355,7 +339,6 @@ footer {
     --card-border: #000000;
     --header-bg: #ffffff;
     --focus: #8a3500;
-    --table-stripe: transparent;
   }
 
   .site-header {
@@ -378,9 +361,6 @@ footer {
     border-color: var(--card-border);
   }
 
-  .card {
-    box-shadow: none;
-  }
 }
 
 /* Kombinace: tmavý režim a vyšší kontrast zároveň.
