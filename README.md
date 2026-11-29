@@ -12,5 +12,5 @@
 | `prefers-contrast: more` | Text má kontrast alespoň 7 : 1 (AAA), okraje jsou silnější a černé, odkazy podtržené a za textem nejsou přechody, protože lidé se slabším zrakem potřebují co nejjasnější rozlišení textu a ovládacích prvků. |
 | `prefers-reduced-motion: reduce` | Vypne se animace objevení karet, plynulé rolování a posun odkazů v navigaci, protože pohyb může lidem s vestibulární poruchou způsobit závrať; stav odkazu je dál poznat podle barvy a podtržení. |
 | `prefers-reduced-transparency: reduce` | Poloprůhledné pozadí karet a navigace se nahradí plnou barvou a zruší se rozostření (`backdrop-filter`), protože průhlednost může zhoršit čitelnost textu. |
-| `forced-colors: active` | TODO |
+| `forced-colors: active` | Karty, tabulka a odkazy v navigaci mají okraj se systémovými barvami (`CanvasText`, `LinkText`) a fokus silný `outline` v barvě `Highlight`, protože stíny a vlastní barvy systém v tomto režimu zahodí. |
 | Kombinace | Při tmavém režimu a vyšším kontrastu zároveň je bílý text na černém pozadí, jinak by pravidlo pro kontrast tmavý režim přepsalo na světlý. |
