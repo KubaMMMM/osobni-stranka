@@ -1,3 +1,188 @@
+/* ==========================================================
+   Osobní stránka – styly
+   Základní styly jsou pro nejmenší displej (mobile first),
+   větší displeje a uživatelská nastavení řeší media rules níže.
+   ========================================================== */
+
+:root {
+  --bg: #f3f1ec;
+  --bg-pattern: radial-gradient(circle at 15% 10%, #dfe8f5 0, transparent 40%),
+    radial-gradient(circle at 85% 30%, #f3e2d3 0, transparent 35%);
+  --text: #1d2125;
+  --muted: #4b5159;
+  --link: #0b5cad;
+  --link-hover: #083f78;
+  --accent: #b34700;
+  --card-bg: rgba(255, 255, 255, 0.72);
+  --card-border: #c9c4b8;
+  --header-bg: linear-gradient(135deg, #e4ecf7, #f6eadf);
+  --focus: #b34700;
+  --table-stripe: rgba(0, 0, 0, 0.04);
+  --radius: 0.75rem;
+  --space: 1rem;
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--bg);
+  background-image: var(--bg-pattern);
+  background-attachment: fixed;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  margin: 0 0 0.5em;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+/* Viditelný fokus pro ovládání klávesnicí */
+:focus-visible {
+  outline: 0.1875rem solid var(--focus);
+  outline-offset: 0.1875rem;
+  border-radius: 0.125rem;
+}
+
+/* Skip link je schovaný mimo obrazovku, při fokusu se ukáže */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -10rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  background: var(--text);
+  color: var(--bg);
+  font-weight: 700;
+  border-radius: var(--radius);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Hlavička */
+.site-header {
+  padding: 1.5rem var(--space);
+  background: var(--header-bg);
+  border-bottom: 0.0625rem solid var(--card-border);
+}
+
+.site-header > p {
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.site-header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.site-header nav a {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border: 0.125rem solid var(--link);
+  border-radius: var(--radius);
+  font-weight: 600;
+  text-decoration: none;
+  background-color: var(--card-bg);
+}
+
+/* Obsah */
+main {
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: var(--space);
+  display: grid;
+  gap: 1.5rem;
+}
+
+.card {
+  padding: 1.25rem;
+  background-color: var(--card-bg);
+  -webkit-backdrop-filter: blur(0.5rem);
+  backdrop-filter: blur(0.5rem);
+  border: 0.0625rem solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.08);
+  animation: objeveni 0.6s ease-out both;
+}
+
+@keyframes objeveni {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Footer */
+footer {
+  padding: 1.5rem var(--space);
+  text-align: center;
+  color: var(--muted);
+  border-top: 0.0625rem solid var(--card-border);
+}
+
+/* ==========================================================
+   Media rules
+   ========================================================== */
+
 @media (min-width: 40em) {
   /* TODO */
 }
