@@ -15,7 +15,8 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
-| Například: odkaz „Více“ bez popisu | WAVE | `a1b2c3d` | 2.4.4 |
+| Odkazy po vyřešení konfliktu měly barvu `#2a7de1`, kontrast jen 3,6 : 1 na světlém pozadí | výpočet kontrastu (stejná chyba jako Contrast Error ve WAVE) | `9f281ed` | 1.4.3 |
+| Na širokém okně lepivá hlavička zakrývala nadpis sekce po kliknutí v navigaci a prvek s fokusem při Shift+Tab | test klávesnicí na šířce 1200 px | `303ab6e` | 2.4.11 |
 
 ## Test media rules
 
