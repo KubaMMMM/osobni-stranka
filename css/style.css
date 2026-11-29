@@ -360,6 +360,22 @@ footer {
   }
 }
 
+/* Kombinace: tmavý režim a vyšší kontrast zároveň.
+   Bez tohoto bloku by pravidlo pro kontrast přepsalo tmavé barvy na bílé. */
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: #000000;
+    --text: #ffffff;
+    --muted: #e0e0e0;
+    --link: #a8d4ff;
+    --link-hover: #ffffff;
+    --card-bg: #000000;
+    --card-border: #ffffff;
+    --header-bg: #000000;
+    --focus: #ffc48a;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   /* TODO */
 }
