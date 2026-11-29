@@ -7,8 +7,8 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
-| Lighthouse (Accessibility) | TODO | TODO |
-| WAVE (Errors a Contrast Errors) | TODO | TODO |
+| Lighthouse (Accessibility) | neměřeno | 100 (desktop, nasazená stránka) |
+| WAVE (Errors a Contrast Errors) | neměřeno | 0 Errors, 0 Contrast Errors, 0 Alerts, AIM Score 10 z 10 |
 | axe-core 4 (pravidla, ze kterých vychází Lighthouse) | nespuštěno | 0 porušení ve světlém i tmavém režimu |
 | Test klávesnicí | na širokém okně fokus zakrytý lepivou hlavičkou | vše dosažitelné Tabem, fokus vždy vidět, skip link funguje, nikde neuvíznu |
 
