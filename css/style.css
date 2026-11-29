@@ -386,8 +386,25 @@ footer {
   }
 }
 
+/* Omezený pohyb: vypnu animaci karet, plynulé rolování a posun odkazů.
+   Barevná změna při najetí zůstává, ta se nehýbe. */
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card {
+    animation: none;
+  }
+
+  .site-header nav a {
+    transition: none;
+  }
+
+  .site-header nav a:hover,
+  .site-header nav a:focus-visible {
+    transform: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
