@@ -65,7 +65,7 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 | 1.4.2 | Audio Control | A | Nevztahuje se | Na stránce se nepřehrává žádný zvuk. |
 | 1.4.3 | Contrast (Minimum) | AA | Splněno | Kontrast textu je ve světlém režimu nejméně 5,3 : 1 a v tmavém 8,3 : 1 (spočítáno pro všechny dvojice barev), opraveno v `9f281ed`. |
 | 1.4.4 | Resize Text | AA | Splněno | Písmo je v rem, při přiblížení na 200 % se nic neztratí ani nepřekrývá. |
-| 1.4.5 | Images of Text | AA | Splněno | Text není v obrázcích, jen krátké popisky přímo uvnitř ilustrací projektů (skóre, teplota), které jsou i v altu. |
+| 1.4.5 | Images of Text | AA | Splněno | Text není v obrázcích, jen krátké popisky přímo uvnitř ilustrací projektů (údaj na displeji, kóta na výkresu), které jsou i v altu. |
 | 1.4.10 | Reflow | AA | Splněno | Na šířce 320 px (400 % přiblížení) není vodorovný posuvník, lepivá hlavička se při přiblížení vypne (`87aa37b`). |
 | 1.4.11 | Non-text Contrast | AA | Splněno | Rámečky odkazů v navigaci a obrys fokusu mají kontrast nad 3 : 1 vůči pozadí. |
 | 1.4.12 | Text Spacing | AA | Splněno | Po přepsání line-height 1,5, letter-spacing 0,12em a word-spacing 0,16em nic nezmizí, tabulka se zalomí a nepřeteče. |
@@ -101,7 +101,7 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
 | 3.1.1 | Language of Page | A | Splněno | Prvek html má lang="cs". |
-| 3.1.2 | Language of Parts | AA | Splněno | Na stránce nejsou části v jiném jazyce, jen vlastní jména (GitHub, Arduino, JavaScript). |
+| 3.1.2 | Language of Parts | AA | Splněno | Na stránce nejsou části v jiném jazyce, jen vlastní jména (GitHub, Arduino, Java, VariCAD). |
 | 3.2.1 | On Focus | A | Splněno | Fokus nic nespouští, jen se zobrazí obrys. |
 | 3.2.2 | On Input | A | Nevztahuje se | Na stránce nejsou formulářové prvky. |
 | 3.2.3 | Consistent Navigation | AA | Nevztahuje se | Web má jen jednu stránku, navigace je jedna. |
