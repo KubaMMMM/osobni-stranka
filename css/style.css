@@ -426,6 +426,29 @@ footer {
   }
 }
 
+/* Vynucené barvy (vysoký kontrast ve Windows): box-shadow zmizí,
+   proto okraje a fokus kreslím přes border a outline se systémovými barvami */
 @media (forced-colors: active) {
-  /* TODO */
+  .card,
+  table,
+  .site-header,
+  footer {
+    border: 0.125rem solid CanvasText;
+  }
+
+  .site-header nav a {
+    border: 0.125rem solid LinkText;
+  }
+
+  .site-header nav a:hover {
+    border-color: Highlight;
+  }
+
+  :focus-visible {
+    outline: 0.25rem solid Highlight;
+  }
+
+  .skip-link {
+    border: 0.125rem solid CanvasText;
+  }
 }
