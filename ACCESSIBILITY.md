@@ -11,6 +11,7 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 | WAVE (Errors a Contrast Errors) | 0 Errors, 0 Contrast Errors, 1 Alert (verze `0a63975`) | 0 Errors, 0 Contrast Errors, 0 Alerts, AIM Score 10 z 10 |
 | axe-core 4 (pravidla, ze kterých vychází Lighthouse) | 0 porušení, ale u 41 prvků kontrast neposoudil kvůli přechodu na pozadí (verze `0a63975`) | 0 porušení ve světlém i tmavém režimu |
 | Test klávesnicí | na širokém okně fokus zakrytý lepivou hlavičkou | vše dosažitelné Tabem, fokus vždy vidět, skip link funguje, nikde neuvíznu |
+| Čtečka obrazovky NVDA (Chrome) | neměřeno | úvod i tabulka se čtou správně: nadpisy s úrovní, navigace, popisek tabulky a u buněk záhlaví řádku i sloupce |
 
 ## Nalezené problémy a jejich opravy
 
