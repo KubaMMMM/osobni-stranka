@@ -258,6 +258,11 @@ footer {
 
 /* Notebook: hlavička se jménem vlevo a navigací vpravo, zůstává nahoře */
 @media (min-width: 60em) {
+  /* lepivá hlavička nesmí zakrýt nadpis sekce ani prvek s fokusem (WCAG 2.4.11) */
+  html {
+    scroll-padding-top: 10rem;
+  }
+
   h1 {
     font-size: 2.5rem;
   }
