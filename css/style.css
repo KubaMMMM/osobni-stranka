@@ -192,6 +192,31 @@ main {
   border-radius: calc(var(--radius) / 2);
 }
 
+/* Tabulka dovedností */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--card-bg);
+  border: 0.0625rem solid var(--card-border);
+}
+
+caption {
+  text-align: left;
+  font-weight: 600;
+  padding-bottom: 0.5rem;
+}
+
+th,
+td {
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  border-bottom: 0.0625rem solid var(--card-border);
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--table-stripe);
+}
+
 /* Footer */
 footer {
   padding: 1.5rem var(--space);
