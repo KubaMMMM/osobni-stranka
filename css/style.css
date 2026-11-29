@@ -21,7 +21,7 @@
   --radius: 0.75rem;
   --space: 1rem;
 
-  color-scheme: light;
+  color-scheme: light dark;
 }
 
 *,
@@ -295,9 +295,25 @@ footer {
   }
 }
 
+/* Tmavý režim: jen přepíšu proměnné, zbytek CSS je používá */
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg: #14171c;
+    --bg-pattern: radial-gradient(circle at 15% 10%, #1d2a3d 0, transparent 40%),
+      radial-gradient(circle at 85% 30%, #2e2219 0, transparent 35%);
+    --text: #e8eaed;
+    --muted: #b6bcc5;
+    --link: #8cc2ff;
+    --link-hover: #c2deff;
+    --accent: #ffb066;
+    --card-bg: rgba(30, 34, 41, 0.75);
+    --card-border: #434a56;
+    --header-bg: linear-gradient(135deg, #1b2533, #2a2119);
+    --focus: #ffb066;
+    --table-stripe: rgba(255, 255, 255, 0.05);
+
+    /* tmavé posuvníky a formulářové prvky */
+    color-scheme: dark;
   }
 }
 
