@@ -181,6 +181,17 @@ main {
   border-radius: 50%;
 }
 
+.projekty-mrizka {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.projekt img {
+  width: 100%;
+  margin-bottom: 1rem;
+  border-radius: calc(var(--radius) / 2);
+}
+
 /* Footer */
 footer {
   padding: 1.5rem var(--space);
