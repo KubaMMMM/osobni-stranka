@@ -1,7 +1,33 @@
-# Osobní stránka
+# Osobní stránka – Jakub Macek
 
 Školní projekt: přístupná osobní stránka, která se přizpůsobuje nastavení uživatele
-(tmavý režim, vyšší kontrast, omezení pohybu a průhlednosti, vynucené barvy).
+(tmavý režim, vyšší kontrast, omezení pohybu a průhlednosti, vynucené barvy)
+a splňuje WCAG 2.2 na úrovni AA.
+
+**Nasazená stránka:** https://kubammmm.github.io/osobni-stranka/
+
+## Co na stránce je
+
+- úvod se jménem a navigace na jednotlivé sekce
+- sekce O mně s obrázkem
+- tři projekty, každý s obrázkem a popisem
+- tabulka dovedností
+- kontakt (odkaz na GitHub)
+
+## Soubory
+
+| Soubor | Obsah |
+| --- | --- |
+| `index.html` | obsah stránky |
+| `css/style.css` | styly včetně všech media rules |
+| `img/` | obrázky (SVG) |
+| `ACCESSIBILITY.md` | zpráva o přístupnosti a tabulka kritérií WCAG 2.2 |
+| `.github/workflows/pages.yml` | automatické nasazení na GitHub Pages po pushi do `main` |
+
+## Jak stránku spustit lokálně
+
+Stačí otevřít `index.html` v prohlížeči. Media rules se dají vyzkoušet v Chrome DevTools:
+Ctrl+Shift+P, „Show Rendering“, „Emulate CSS media feature“.
 
 ## Media rules
 
