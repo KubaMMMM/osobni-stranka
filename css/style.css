@@ -218,9 +218,19 @@ caption {
 
 th,
 td {
-  padding: 0.6rem 0.75rem;
+  padding: 0.5rem;
   text-align: left;
   border-bottom: 0.0625rem solid var(--card-border);
+  /* dlouhá slova se zalomí, aby tabulka nepřetekla při větších rozestupech textu */
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+@media (min-width: 40em) {
+  th,
+  td {
+    padding: 0.6rem 0.75rem;
+  }
 }
 
 tbody tr:nth-child(even) {
@@ -263,9 +273,6 @@ footer {
   }
 
   .site-header {
-    position: sticky;
-    top: 0;
-    z-index: 10;
     display: grid;
     grid-template-columns: 1fr auto;
     align-items: center;
@@ -289,6 +296,21 @@ footer {
 
   .projekty-mrizka {
     grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Hlavička je lepivá jen na dost vysokém okně. Při přiblížení na 200 %
+   by jinak zabírala skoro třetinu výšky obrazovky. */
+@media (min-width: 60em) and (min-height: 40em) {
+  /* lepivá hlavička nesmí zakrýt nadpis sekce ani prvek s fokusem (WCAG 2.4.11) */
+  html {
+    scroll-padding-top: 10rem;
+  }
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
   }
 }
 
