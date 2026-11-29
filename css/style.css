@@ -171,6 +171,16 @@ main {
   }
 }
 
+.o-mne {
+  display: grid;
+  gap: 1rem;
+}
+
+.o-mne img {
+  width: 10rem;
+  border-radius: 50%;
+}
+
 /* Footer */
 footer {
   padding: 1.5rem var(--space);
