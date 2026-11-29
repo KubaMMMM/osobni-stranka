@@ -229,16 +229,70 @@ footer {
    Media rules
    ========================================================== */
 
+/* Tablet: navigace do řádku, O mně vedle sebe, projekty ve dvou sloupcích */
 @media (min-width: 40em) {
-  /* TODO */
+  .site-header nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .o-mne {
+    grid-template-columns: auto 1fr;
+    align-items: start;
+  }
+
+  .projekty-mrizka {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
+/* Notebook: hlavička se jménem vlevo a navigací vpravo, zůstává nahoře */
 @media (min-width: 60em) {
-  /* TODO */
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    column-gap: 2rem;
+    padding: 1rem 2rem;
+  }
+
+  .site-header > p {
+    grid-column: 1;
+    margin: 0;
+  }
+
+  .site-header nav {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  main {
+    padding: 2rem;
+  }
+
+  .projekty-mrizka {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
+/* Široký monitor: obsah ve dvou sloupcích, aby řádky nebyly moc dlouhé */
 @media (min-width: 80em) {
-  /* TODO */
+  main {
+    max-width: 85rem;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #o-mne,
+  #projekty {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
