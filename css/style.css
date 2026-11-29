@@ -218,9 +218,19 @@ caption {
 
 th,
 td {
-  padding: 0.6rem 0.75rem;
+  padding: 0.5rem;
   text-align: left;
   border-bottom: 0.0625rem solid var(--card-border);
+  /* dlouhá slova se zalomí, aby tabulka nepřetekla při větších rozestupech textu */
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+@media (min-width: 40em) {
+  th,
+  td {
+    padding: 0.6rem 0.75rem;
+  }
 }
 
 tbody tr:nth-child(even) {
