@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
   <meta name="color-scheme" content="light">
-  <title>TODO: Jméno Příjmení – osobní stránka</title>
+  <title>Jakub Macek – osobní stránka</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#obsah">Přejít na obsah</a>
 
   <header class="site-header">
-    <h1>TODO: Jméno Příjmení</h1>
-    <p>TODO: jedna věta o vás.</p>
+    <h1>Jakub Macek</h1>
+    <p>Student, který rád zkouší, jak věci fungují – od webů po malé projekty s elektronikou.</p>
     <nav aria-label="Hlavní navigace">
       <ul>
         <li><a href="#o-mne">O mně</a></li>
@@ -28,35 +28,73 @@
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
-           a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
-      -->
-      <p>TODO: pár vět o vás.</p>
+      <div class="o-mne">
+        <img src="img/profil.svg" alt="Kreslený portrét: usměvavý kluk s hnědými vlasy v modrém tričku" width="200" height="200">
+        <div>
+          <p>Jmenuju se Jakub a chodím do třídy C3b. Ve škole mě nejvíc baví programování a tvorba webů, protože hned vidím výsledek své práce.</p>
+          <p>Ve volném čase hraju florbal, stavím jednoduché věci s Arduinem a občas zkouším naprogramovat malou hru. Rád se učím z návodů a dokumentace, i když přiznávám, že nejvíc se naučím, když mi něco nefunguje.</p>
+          <p>Tahle stránka vznikla jako školní projekt. Snažil jsem se, aby ji mohl používat každý – i s klávesnicí, čtečkou obrazovky nebo v tmavém režimu.</p>
+        </div>
+      </div>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
-      <article class="card">
-        <h3>TODO: název projektu</h3>
-        <p>TODO: stručný popis projektu.</p>
-      </article>
+      <div class="projekty-mrizka">
+        <article class="card projekt">
+          <img src="img/projekt-hra.svg" alt="Snímek hry: žlutý čtvereček skáče přes červené překážky, nahoře je skóre 120" width="320" height="180">
+          <h3>Skákací hra v JavaScriptu</h3>
+          <p>Jednoduchá hra v prvku canvas, kde postavička přeskakuje překážky. Naučil jsem se na ní práci s časem, kolizemi a ovládáním z klávesnice.</p>
+        </article>
+        <article class="card projekt">
+          <img src="img/projekt-oddil.svg" alt="Náhled webu florbalového oddílu s modrou hlavičkou, textem a oranžovým tlačítkem" width="320" height="180">
+          <h3>Web pro florbalový oddíl</h3>
+          <p>Návrh jednoduchého webu pro náš oddíl s rozpisem tréninků a výsledky zápasů. Řešil jsem hlavně, aby se dobře četl na mobilu.</p>
+        </article>
+        <article class="card projekt">
+          <img src="img/projekt-meteo.svg" alt="Domácí meteostanice: zelená krabička s displejem, který ukazuje 21 °C" width="320" height="180">
+          <h3>Meteostanice s Arduinem</h3>
+          <p>Čidlo teploty a vlhkosti připojené k Arduinu, které ukazuje hodnoty na malém displeji. Další krok je posílat data do počítače a kreslit z nich graf.</p>
+        </article>
+      </div>
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
       <table>
-        <caption>TODO: popisek tabulky</caption>
+        <caption>Přehled mých dovedností a toho, jak dlouho se jim věnuju</caption>
         <thead>
           <tr>
             <th scope="col">Dovednost</th>
             <th scope="col">Úroveň</th>
+            <th scope="col">Jak dlouho</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <th scope="row">TODO: dovednost</th>
-            <td>TODO: úroveň</td>
+            <th scope="row">HTML a CSS</th>
+            <td>pokročilý</td>
+            <td>2 roky</td>
+          </tr>
+          <tr>
+            <th scope="row">JavaScript</th>
+            <td>mírně pokročilý</td>
+            <td>1 rok</td>
+          </tr>
+          <tr>
+            <th scope="row">Git a GitHub</th>
+            <td>začátečník</td>
+            <td>půl roku</td>
+          </tr>
+          <tr>
+            <th scope="row">Arduino (C++)</th>
+            <td>začátečník</td>
+            <td>1 rok</td>
+          </tr>
+          <tr>
+            <th scope="row">Angličtina</th>
+            <td>B1</td>
+            <td>od základní školy</td>
           </tr>
         </tbody>
       </table>
@@ -65,15 +103,15 @@
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
-        <p>E-mail: <a href="mailto:TODO">TODO</a></p>
+        <p>Nejlíp mě zastihnete přes GitHub, kde jsou i moje školní projekty:</p>
+        <p><a href="https://github.com/KubaMMMM">Můj profil na GitHubu (KubaMMMM)</a></p>
       </address>
     </section>
 
   </main>
 
   <footer>
-    <p>© TODO: rok a jméno</p>
+    <p>© 2026 Jakub Macek</p>
   </footer>
 </body>
 </html>
